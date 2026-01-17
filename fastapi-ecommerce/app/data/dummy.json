@@ -1,0 +1,72 @@
+[
+    {
+        "id": "0005a4ea-ce3f-4dd7-bee0-f4ccc70fea6a",
+        "sku": "XIAO-359GB-001",
+        "name": "Xiaomi Model ProXr",
+        "description": "Official Xiaomi product with manufacturer warranty",
+        "category": "laptops",
+        "brand": "Xiaomi",
+        "price": 27000.0,
+        "currency": "INR",
+        "discount_percent": 20.0,
+        "stock": 27,
+        "is_active": true,
+        "rating": 4.8,
+        "tags": [
+            "charger",
+            "screenguard",
+            "tablet"
+        ],
+        "image_urls": [
+            "https://cdn.example.com/xiaomi/front.png",
+            "https://cdn.example.com/xiaomi/back.png"
+        ],
+        "dimensions_cm": {
+            "length": 27.4,
+            "width": 20.8,
+            "height": 1.9
+        },
+        "seller": {
+            "seller_id": "73cbdd06-5668-4e52-b172-e765f8468398",
+            "name": "Vijay Sales",
+            "email": "support@mistore.in",
+            "website": "https://www.mistore.in"
+        },
+        "created_at": "2024-09-06T00:00:00Z"
+    },
+    {
+        "id": "f843a60a-be4b-43d1-8301-0f377229e7ef",
+        "sku": "XIAO-359GB-002",
+        "name": "Xiaomi Model ProXr2",
+        "description": "Official Xiaomi product with manufacturer warranty",
+        "category": "laptops",
+        "brand": "Xiaomi",
+        "price": 30000.0,
+        "currency": "INR",
+        "discount_percent": 10.0,
+        "stock": 17,
+        "is_active": true,
+        "rating": 4.8,
+        "tags": [
+            "charger",
+            "screenguard",
+            "tablet"
+        ],
+        "image_urls": [
+            "https://cdn.example.com/xiaomi/front.png",
+            "https://cdn.example.com/xiaomi/back.png"
+        ],
+        "dimensions_cm": {
+            "length": 27.4,
+            "width": 20.8,
+            "height": 1.9
+        },
+        "seller": {
+            "seller_id": "73cbdd06-5668-4e52-b172-e765f8468398",
+            "name": "Vijay Sales",
+            "email": "support@mistore.in",
+            "website": "https://www.mistore.in"
+        },
+        "created_at": "2026-01-17T01:02:36.850358Z"
+    }
+]
